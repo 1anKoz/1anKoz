@@ -81,8 +81,6 @@ After hours, I am fully dedicated to my startup, famirise - a mobile app that in
             <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
             <a href="https://www.autodesk.com/pl/products/inventor/overview" target="_blank" rel="noreferrer"><img src="images/autodesk-inventor-seeklogo.svg" alt="autodesk inventor" width="40" height="40"/></a>
             <a href="https://github.com/1anKoz" target="_blank" rel="noreferrer"><img src="images/github-logo.png" alt="GitHub" width="40" height="40"/></a>
-            <a href="https://github.com/features/copilot" target="_blank" rel="noreferrer"><img src="images/icons8-github-copilot-96.png" alt="Copilot" width="40" height="40"/></a>
-            <a href="https://claude.ai/login" target="_blank" rel="noreferrer"><img src="images/claude-seeklogo.png" alt="Claude" width="40" height="40"/></a>
         </td>
     </tr>
 </table>
