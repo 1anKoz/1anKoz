@@ -59,6 +59,7 @@ After hours, I am fully dedicated to my startup, famirise - a mobile app that in
     <tr>
         <td align="center"><b>Mobile</b></td>
         <td align="center"><b>Machine Learning</b></td>
+        <td align="center"><b>AI</b></td>
         <td align="center"><b>Other</b></td>
     </tr>
     <tr>
@@ -73,9 +74,15 @@ After hours, I am fully dedicated to my startup, famirise - a mobile app that in
             <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/></a>
         </td>
         <td align="center">
+            <a href="https://github.com/features/copilot" target="_blank" rel="noreferrer"><img src="images/icons8-github-copilot-96.png" alt="Copilot" width="40" height="40"/></a>
+            <a href="https://claude.ai/login" target="_blank" rel="noreferrer"><img src="images/claude-seeklogo.png" alt="Claude" width="40" height="40"/></a>
+        </td>
+        <td align="center">
             <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
             <a href="https://www.autodesk.com/pl/products/inventor/overview" target="_blank" rel="noreferrer"><img src="images/autodesk-inventor-seeklogo.svg" alt="autodesk inventor" width="40" height="40"/></a>
             <a href="https://github.com/1anKoz" target="_blank" rel="noreferrer"><img src="images/github-logo.png" alt="GitHub" width="40" height="40"/></a>
+            <a href="https://github.com/features/copilot" target="_blank" rel="noreferrer"><img src="images/icons8-github-copilot-96.png" alt="Copilot" width="40" height="40"/></a>
+            <a href="https://claude.ai/login" target="_blank" rel="noreferrer"><img src="images/claude-seeklogo.png" alt="Claude" width="40" height="40"/></a>
         </td>
     </tr>
 </table>
@@ -98,13 +105,17 @@ A mobile app that inspires and empowers people to nurture meaningful relationshi
 <br/>
 
 ## 📊 GitHub Stats:
-<div align="center">
+
+<div data-importer="stats" align="center">
+  <img src="https://streak-stats.demolab.com?user=1anKoz&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+</div>
+<!-- <div align="center">
     <img src="https://nirzak-streak-stats.vercel.app/?user=1anKoz&theme=dark&hide_border=false" />
-    <!-- <br/>
+    <br/>
     <img src="https://github-readme-stats.vercel.app/api?username=1anKoz&theme=dark&hide_border=false&include_all_commits=false&count_private=false" />
     <br/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=1anKoz&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" /> -->
-</div>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=1anKoz&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
+</div> -->
 
 ## 🏆 GitHub Trophies
 ![](https://github-trophies.vercel.app/?username=1anKoz)
