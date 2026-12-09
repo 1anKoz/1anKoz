@@ -102,7 +102,9 @@ The project implements a **GitHub Actions CI/CD** that includes static code anal
 One of the first projects I was learning on. The app aimed to organise books, track reading progess and speed, save quotes and personal notes and leave reviews. Project was developed in **.NET6** with **SQL Server** database. It implements **Repository Pattern** and **Dependency Injection**
 ### 👨‍👩‍👧‍👦 [famirise](https://youtube.com/shorts/-5o1RbpjKhY?feature=share)<!-- (famirise.com) -->
 A mobile app that inspires and empowers people to nurture meaningful relationships with their partners, families, and children.
+
 See the [PROTOTYPE](https://github.com/1anKoz/famrise-prototype)
+
 See the [NEWEST VERSION](https://github.com/1anKoz/famrise)
 <br/>
 
