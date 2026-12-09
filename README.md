@@ -2,10 +2,12 @@
 <h3 align="center">.NET/Angular developer 
     <!-- | <a href="https://famirise.com" target="blank">famirise</a> startup founder -->
 </h3>
+<!--I am currently part of [Endevelo](https://endevelo.com/projects), where we engineer cutting-edge IT systems and applications for leading organizations across the UK, Poland, and beyond. Our expertise spans robust web solutions (CRM, ERP, CMS) built with .NET + Angular or Umbraco and high-performance mobile apps developed with Flutter + Firebase, empowering our clients to achieve their boldest ambitions.
 
-I am currently part of [Endevelo](https://endevelo.com/projects), where we engineer cutting-edge IT systems and applications for leading organizations across the UK, Poland, and beyond. Our expertise spans robust web solutions (CRM, ERP, CMS) built with .NET + Angular or Umbraco and high-performance mobile apps developed with Flutter + Firebase, empowering our clients to achieve their boldest ambitions.
+After hours, I am fully dedicated to my startup, famirise - a mobile app that inspires and empowers people to nurture meaningful relationships with their partners, families, and children. My mission is to help others sustain love and connection in today’s fast-paced world. -->
+I’ve been programming for 3,5 years now. For last 2,5 years as a fullstack developer. I am experienced in developing and maintaining complex systems for large clients from production, through transport and logistics to energy sectors.
 
-After hours, I am fully dedicated to my startup, famirise - a mobile app that inspires and empowers people to nurture meaningful relationships with their partners, families, and children. My mission is to help others sustain love and connection in today’s fast-paced world.
+I stay up-to-date with agentic coding and newest technologies, but I never blindly rely on AI and take full ownership of the decisions and processes.
 
 <h3 align="right">📞 Connect with me:</h3>
 <p align="right">
@@ -99,7 +101,8 @@ The project implements a **GitHub Actions CI/CD** that includes static code anal
 One of the first projects I was learning on. The app aimed to organise books, track reading progess and speed, save quotes and personal notes and leave reviews. Project was developed in **.NET6** with **SQL Server** database. It implements **Repository Pattern** and **Dependency Injection**
 ### 👨‍👩‍👧‍👦 [famirise](https://youtube.com/shorts/-5o1RbpjKhY?feature=share)<!-- (famirise.com) -->
 A mobile app that inspires and empowers people to nurture meaningful relationships with their partners, families, and children.
-
+See the [PROTOTYPE](https://github.com/1anKoz/famrise-prototype)
+See the [NEWEST VERSION](https://github.com/1anKoz/famrise)
 <br/>
 
 ## 📊 GitHub Stats:
