@@ -2,9 +2,10 @@
 <h3 align="center">.NET/Angular developer 
     <!-- | <a href="https://famirise.com" target="blank">famirise</a> startup founder -->
 </h3>
-<!--I am currently part of [Endevelo](https://endevelo.com/projects), where we engineer cutting-edge IT systems and applications for leading organizations across the UK, Poland, and beyond. Our expertise spans robust web solutions (CRM, ERP, CMS) built with .NET + Angular or Umbraco and high-performance mobile apps developed with Flutter + Firebase, empowering our clients to achieve their boldest ambitions.
+<!-- I am currently part of [Endevelo](https://endevelo.com/projects), where we engineer cutting-edge IT systems and applications for leading organizations across the UK, Poland, and beyond. Our expertise spans robust web solutions (CRM, ERP, CMS) built with .NET + Angular or Umbraco and high-performance mobile apps developed with Flutter + Firebase, empowering our clients to achieve their boldest ambitions. -->
 
-After hours, I am fully dedicated to my startup, famirise - a mobile app that inspires and empowers people to nurture meaningful relationships with their partners, families, and children. My mission is to help others sustain love and connection in today’s fast-paced world. -->
+<!-- After hours, I am fully dedicated to my startup, famirise - a mobile app that inspires and empowers people to nurture meaningful relationships with their partners, families, and children. My mission is to help others sustain love and connection in today’s fast-paced world. -->
+
 I’ve been programming for 3,5 years now. For last 2,5 years as a fullstack developer. I am experienced in developing and maintaining complex systems for large clients from production, through transport and logistics to energy sectors.
 
 I stay up-to-date with agentic coding and newest technologies, but I never blindly rely on AI and take full ownership of the decisions and processes.
